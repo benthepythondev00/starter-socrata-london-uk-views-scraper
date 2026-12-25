@@ -1,0 +1,57 @@
+{
+  "aid": "benthepythondev:socrata-london-uk-views-scraper",
+  "name": "Socrata London UK Views Scraper",
+  "description": "Collect London Datastore records as normalized JSON, CSV, or Excel rows and triage saved exports offline for ingestion readiness.",
+  "url": "https://raw.githubusercontent.com/benthepythondev00/starter-socrata-london-uk-views-scraper/main/apis.json",
+  "created": "2026-12-25",
+  "modified": "2026-12-25",
+  "specificationVersion": "0.18",
+  "tags": [
+    "apify",
+    "london-datastore",
+    "socrata",
+    "uk-open-data",
+    "cli",
+    "data-engineering",
+    "json"
+  ],
+  "apis": [
+    {
+      "aid": "benthepythondev:socrata-london-uk-views-scraper:v1",
+      "name": "Socrata London UK Views Scraper Actor",
+      "description": "Synchronous Apify Actor endpoint returning normalized London Datastore dataset rows.",
+      "humanURL": "https://apify.com/benthepythondev/socrata-london-uk-views-scraper",
+      "baseURL": "https://api.apify.com/v2/acts/benthepythondev~socrata-london-uk-views-scraper",
+      "tags": [
+        "open-data",
+        "london",
+        "uk",
+        "apify"
+      ],
+      "properties": [
+        {
+          "type": "OpenAPI",
+          "url": "https://raw.githubusercontent.com/benthepythondev00/starter-socrata-london-uk-views-scraper/main/schema/openapi.json"
+        },
+        {
+          "type": "PostmanCollection",
+          "url": "https://raw.githubusercontent.com/benthepythondev00/starter-socrata-london-uk-views-scraper/main/schema/postman-collection.json"
+        },
+        {
+          "type": "Documentation",
+          "url": "https://github.com/benthepythondev00/starter-socrata-london-uk-views-scraper"
+        },
+        {
+          "type": "Pricing",
+          "url": "https://apify.com/benthepythondev/socrata-london-uk-views-scraper"
+        }
+      ]
+    }
+  ],
+  "maintainers": [
+    {
+      "FN": "benthepythondev",
+      "url": "https://apify.com/benthepythondev"
+    }
+  ]
+}

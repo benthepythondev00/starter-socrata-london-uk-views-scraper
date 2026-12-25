@@ -1,0 +1,16 @@
+# Socrata London UK Views Scraper Starter
+
+> Zero-dependency offline Python CLI, schemas, and tests for triaging saved JSON exports from the Socrata London UK Views Scraper Apify Actor into ingestion-ready (`ready`) and manual-review (`review`) cohorts.
+
+## Primary destination
+- [Socrata London UK Views Scraper on Apify](https://apify.com/benthepythondev/socrata-london-uk-views-scraper): Live Apify Actor (`benthepythondev/socrata-london-uk-views-scraper`, ID `T97UHYpVp4RMOvzYB`).
+
+## Repository files
+- [README.md](https://raw.githubusercontent.com/benthepythondev00/starter-socrata-london-uk-views-scraper/main/README.md): Copyable offline command, expected output, 0-100 scoring rubric, schema table, pricing, and FAQ.
+- [python/triage_london_views.py](https://raw.githubusercontent.com/benthepythondev00/starter-socrata-london-uk-views-scraper/main/python/triage_london_views.py): Offline Python 3.9+ CLI that deduplicates by string `id`, scores readiness, and exports JSON or CSV.
+- [examples/sample-export.json](https://raw.githubusercontent.com/benthepythondev00/starter-socrata-london-uk-views-scraper/main/examples/sample-export.json): Synthetic 5-row export matching all 16 real Actor fields.
+- [docs/offline-triage-comparison.md](https://raw.githubusercontent.com/benthepythondev00/starter-socrata-london-uk-views-scraper/main/docs/offline-triage-comparison.md): Comparison of raw JSON export vs offline triage CLI vs ad-hoc scripts.
+- [schema/openapi.json](https://raw.githubusercontent.com/benthepythondev00/starter-socrata-london-uk-views-scraper/main/schema/openapi.json): OpenAPI 3.0.3 definition for the Apify synchronous dataset endpoint.
+- [schema/postman-collection.json](https://raw.githubusercontent.com/benthepythondev00/starter-socrata-london-uk-views-scraper/main/schema/postman-collection.json): Postman v2.1 collection for running the Actor.
+- [skills/socrata-london-uk-views-scraper-starter/SKILL.md](https://raw.githubusercontent.com/benthepythondev00/starter-socrata-london-uk-views-scraper/main/skills/socrata-london-uk-views-scraper-starter/SKILL.md): Agent skill instructions.
+- [tests/test_triage_cli.py](https://raw.githubusercontent.com/benthepythondev00/starter-socrata-london-uk-views-scraper/main/tests/test_triage_cli.py): Offline unit tests.

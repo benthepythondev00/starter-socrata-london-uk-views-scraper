@@ -1,0 +1,45 @@
+{
+  "info": {
+    "_postman_id": "a7b4d0e2-8f3e-4c9a-9a1d-399b8966f47b",
+    "name": "Socrata London UK Views Scraper (Apify Actor)",
+    "description": "Synchronous Apify API request for https://apify.com/benthepythondev/socrata-london-uk-views-scraper",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Run Sync and Get Dataset Items (3 rows)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{APIFY_TOKEN}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"maxResults\": 3\n}"
+        },
+        "url": {
+          "raw": "https://api.apify.com/v2/acts/benthepythondev~socrata-london-uk-views-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.00755&memory=512",
+          "protocol": "https",
+          "host": ["api", "apify", "com"],
+          "path": [
+            "v2",
+            "acts",
+            "benthepythondev~socrata-london-uk-views-scraper",
+            "run-sync-get-dataset-items"
+          ],
+          "query": [
+            { "key": "maxTotalChargeUsd", "value": "0.00755" },
+            { "key": "memory", "value": "512" }
+          ]
+        }
+      }
+    }
+  ]
+}

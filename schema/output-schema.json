@@ -1,0 +1,12 @@
+{
+  "$schema": "https://apify.com/schemas/v1/output.ide.json",
+  "actorOutputSchemaVersion": 1,
+  "title": "Socrata London UK Views Scraper output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Result results",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

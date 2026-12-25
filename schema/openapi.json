@@ -1,0 +1,113 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Socrata London UK Views Scraper Apify Actor API",
+    "version": "1.0.1",
+    "description": "Run the benthepythondev/socrata-london-uk-views-scraper Apify Actor synchronously and download normalized London Datastore view records as JSON."
+  },
+  "servers": [
+    {
+      "url": "https://api.apify.com/v2",
+      "description": "Apify REST API v2"
+    }
+  ],
+  "paths": {
+    "/acts/benthepythondev~socrata-london-uk-views-scraper/run-sync-get-dataset-items": {
+      "post": {
+        "operationId": "runSocrataLondonUkViewsScraperSync",
+        "summary": "Run Socrata London UK Views Scraper and return dataset items",
+        "parameters": [
+          {
+            "name": "maxTotalChargeUsd",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "example": 0.00755
+            },
+            "description": "Maximum USD charge cap for the pay-per-event run."
+          },
+          {
+            "name": "memory",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 512
+            },
+            "description": "Run memory in megabytes."
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "maxResults": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 1000,
+                    "default": 3
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Array of normalized London Datastore export rows",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/LondonDatastoreViewRow"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    },
+    "schemas": {
+      "LondonDatastoreViewRow": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "nullable": true },
+          "organization_id": { "type": "string", "nullable": true },
+          "groups_id": { "type": "string", "nullable": true },
+          "resources_id": { "type": "string", "nullable": true },
+          "name": { "type": "string", "nullable": true },
+          "organization_name": { "type": "string", "nullable": true },
+          "groups_name": { "type": "string", "nullable": true },
+          "resources_name": { "type": "string", "nullable": true },
+          "title": { "type": "string", "nullable": true },
+          "organization_title": { "type": "string", "nullable": true },
+          "groups_title": { "type": "string", "nullable": true },
+          "url": { "type": "string", "format": "uri", "nullable": true },
+          "description": { "type": "string", "nullable": true },
+          "resources_description": { "type": "string", "nullable": true },
+          "source": { "type": "string" },
+          "scraped_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    }
+  }
+}

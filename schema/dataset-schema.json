@@ -1,0 +1,97 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Result results",
+      "transformation": {
+        "fields": [
+          "id",
+          "organization_id",
+          "groups_id",
+          "resources_id",
+          "name",
+          "organization_name",
+          "groups_name",
+          "resources_name",
+          "title",
+          "organization_title",
+          "groups_title",
+          "url",
+          "description",
+          "resources_description",
+          "source",
+          "scraped_at"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "id": {
+            "label": "Id",
+            "format": "text"
+          },
+          "organization_id": {
+            "label": "Organization Id",
+            "format": "text"
+          },
+          "groups_id": {
+            "label": "Groups Id",
+            "format": "text"
+          },
+          "resources_id": {
+            "label": "Resources Id",
+            "format": "text"
+          },
+          "name": {
+            "label": "Name",
+            "format": "text"
+          },
+          "organization_name": {
+            "label": "Organization Name",
+            "format": "text"
+          },
+          "groups_name": {
+            "label": "Groups Name",
+            "format": "text"
+          },
+          "resources_name": {
+            "label": "Resources Name",
+            "format": "text"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "organization_title": {
+            "label": "Organization Title",
+            "format": "text"
+          },
+          "groups_title": {
+            "label": "Groups Title",
+            "format": "text"
+          },
+          "url": {
+            "label": "Url",
+            "format": "link"
+          },
+          "description": {
+            "label": "Description",
+            "format": "text"
+          },
+          "resources_description": {
+            "label": "Resources Description",
+            "format": "text"
+          },
+          "source": {
+            "label": "Source",
+            "format": "text"
+          },
+          "scraped_at": {
+            "label": "Scraped At",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

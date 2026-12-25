@@ -1,0 +1,20 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Socrata London UK Views Scraper Offline Triage CLI",
+  "description": "Zero-dependency Python 3.9+ offline triage CLI, OpenAPI 3.0.3 spec, Postman collection, and Agent Skill for saved JSON exports from https://apify.com/benthepythondev/socrata-london-uk-views-scraper.",
+  "folders": [
+    "docs",
+    "examples",
+    "python",
+    "schema",
+    "skills"
+  ],
+  "excludeFolders": [
+    "tests"
+  ],
+  "rules": [
+    "Run python/triage_london_views.py completely offline with no APIFY_TOKEN or network access against saved JSON exports.",
+    "Always preserve id, organization_id, groups_id, and resources_id as strings to prevent leading-zero loss.",
+    "A record is classified as ready only when readiness_score >= min_score (default 75) AND id, resources_id, and a valid HTTP(S) url are all present."
+  ]
+}

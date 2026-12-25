@@ -1,0 +1,18 @@
+{
+  "title": "Socrata London UK Views Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "maxResults": {
+      "title": "Maximum results",
+      "type": "integer",
+      "description": "Maximum records saved to the default dataset.",
+      "editor": "number",
+      "default": 3,
+      "prefill": 3,
+      "minimum": 1,
+      "maximum": 1000
+    }
+  },
+  "required": []
+}

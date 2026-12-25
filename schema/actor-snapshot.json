@@ -1,0 +1,31 @@
+{
+  "verifiedAt": "2026-12-25",
+  "actor": {
+    "id": "T97UHYpVp4RMOvzYB",
+    "username": "benthepythondev",
+    "name": "socrata-london-uk-views-scraper",
+    "fullName": "benthepythondev/socrata-london-uk-views-scraper",
+    "title": "Socrata London UK Views Scraper",
+    "url": "https://apify.com/benthepythondev/socrata-london-uk-views-scraper",
+    "latestBuildNumber": "1.0.1",
+    "defaultRunOptions": {
+      "build": "latest",
+      "timeoutSecs": 300,
+      "memoryMbytes": 512
+    }
+  },
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 0.00005,
+      "BRONZE": 0.000045,
+      "SILVER": 0.0000425,
+      "GOLD": 0.00004
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.0025,
+      "BRONZE": 0.00225,
+      "SILVER": 0.002125,
+      "GOLD": 0.002
+    }
+  }
+}
